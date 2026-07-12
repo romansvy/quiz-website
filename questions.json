@@ -1,0 +1,26 @@
+[
+{
+  "question": "Was bedeutet WWW",
+  "choice1": "Einfach 3 Buchstaben",
+  "choice2": "World Wide Web",
+  "choice3": "White, Wensday, Window",
+  "choice4": "World Wide Work",
+  "answer": 2
+},
+{
+  "question": "Was ist ein Algorithmus?",
+  "choice1": "Daten speichern Methode",
+  "choice2": "Computer Betriebssystem",
+  "choice3": "Internetverbindung Technik",
+  "choice4": "Schrittfolge zur Lösung",
+  "answer": 4
+},
+{
+  "question": "Was bedeutet Open Source?",
+  "choice1": "Frei zugänglicher Code",
+  "choice2": "Geschlossene Software Lizenz",
+  "choice3": " Nur privat nutzbar",
+  "choice4": "Kostenpflichtige Programme",
+  "answer": 1
+}
+]
